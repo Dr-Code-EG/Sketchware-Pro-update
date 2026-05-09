@@ -92,7 +92,7 @@ dependencies {
     implementation fileTree(dir: "libs", include: ["*.jar", "*.aar"])
 
     implementation "androidx.appcompat:appcompat:1.7.1"
-    implementation "androidx.core:core-splashscreen:1.0.1"
+    implementation "androidx.core:core-splashscreen:1.2.0"
     implementation "androidx.activity:activity:1.13.0"
     implementation "androidx.recyclerview:recyclerview:1.4.0"
     implementation "androidx.cardview:cardview:1.0.0"
@@ -104,7 +104,7 @@ dependencies {
 
     implementation "com.github.bumptech.glide:glide:5.0.4"
 
-    implementation 'androidx.exifinterface:exifinterface:1.4.1'
+    implementation 'androidx.exifinterface:exifinterface:1.4.2'
     implementation "androidx.preference:preference:1.2.1"
 
     def editorGroupId = "io.github.Rosemoe.sora-editor"
@@ -130,7 +130,7 @@ dependencies {
     implementation "com.android.tools:r8:8.12.30"
     implementation "com.github.Iyxan23:zipalign-java:1.2.2"
 
-    implementation "com.google.code.gson:gson:2.13.1"
+    implementation "com.google.code.gson:gson:2.14.0"
     implementation "com.madgag:scpkix-jdk15on:1.47.0.2"
 
     implementation 'io.noties.markwon:core:4.6.2'
@@ -162,7 +162,7 @@ dependencies {
     if (analyticsEnabled) {
         new File("$projectDir/google-services.json").text = secrets
     }
-    implementation platform("com.google.firebase:firebase-bom:34.12.0")
+    implementation platform("com.google.firebase:firebase-bom:34.13.0")
     implementation "com.google.firebase:firebase-crashlytics"
     implementation "com.google.firebase:firebase-analytics"
     implementation "com.google.firebase:firebase-messaging"
