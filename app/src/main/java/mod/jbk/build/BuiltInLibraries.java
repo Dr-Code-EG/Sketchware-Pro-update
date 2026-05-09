@@ -102,6 +102,7 @@ public class BuiltInLibraries {
     public static String FIREBASE_MEASUREMENT_CONNECTOR = "firebase-measurement-connector-18.0.0";
     public static String FIREBASE_MESSAGING = "firebase-messaging-19.0.0";
     public static String FIREBASE_STORAGE = "firebase-storage-19.0.0";
+    public static String GRIDLAYOUT = "gridlayout-1.1.0";
     public static String GLIDE = "glide-5.0.4";
     public static String GLIDE_ANNOTATIONS = "annotations-5.0.4";
     public static String GLIDE_DISKLRUCACHE = "disklrucache-5.0.4";
@@ -217,6 +218,8 @@ public class BuiltInLibraries {
             new BuiltInLibrary(ANDROIDX_EMOJI2_VIEWS_HELPER, List.of(ANDROIDX_COLLECTION_JVM, ANDROIDX_CORE, ANDROIDX_EMOJI2)),
 
             new BuiltInLibrary(ANDROIDX_EXIFINTERFACE, List.of(ANDROIDX_ANNOTATION_JVM)),
+
+            new BuiltInLibrary(GRIDLAYOUT, List.of(ANDROIDX_ANNOTATION_JVM, ANDROIDX_CORE), "androidx.gridlayout.widget"),
 
             new BuiltInLibrary(ANDROIDX_FRAGMENT, List.of(ANDROIDX_ACTIVITY, ANDROIDX_ANNOTATION_EXPERIMENTAL, ANDROIDX_ANNOTATION_JVM,
                     ANDROIDX_COLLECTION_JVM, ANDROIDX_CORE_KTX,

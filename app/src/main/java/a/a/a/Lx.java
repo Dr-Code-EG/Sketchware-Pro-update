@@ -91,6 +91,7 @@ public class Lx {
             content.append("""
                     implementation 'androidx.appcompat:appcompat:1.7.1'\r
                     implementation 'com.google.android.material:material:1.12.0'\r
+                    implementation 'androidx.gridlayout:gridlayout:1.1.0'\r
                     """);
         }
 
